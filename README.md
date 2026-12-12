@@ -1,4 +1,4 @@
-![Git – Masterclass](https://img.shields.io/badge/Git-Masterclass-green?style=for-the-badge\&logo=git\&logoColor=white)
+![Git – Masterclass]
 
 # Git Masterclass: From Fundamentals to Production
 
@@ -8,12 +8,6 @@ This repository is your central hub for learning **Git from fundamentals to real
 It complements the video lectures with structured notes, diagrams, and examples that help you understand **how Git actually works under the hood**, not just how to use commands.
 
 This masterclass is a **3-part series** focused on building a strong conceptual foundation first, then applying that knowledge to real-world collaboration and production workflows, and finally mastering advanced history and integration strategies.
-
----
-
-## YouTube Playlist for This Course
-
-Git Masterclass Playlist: [https://www.youtube.com/playlist?list=PLmPit9IIdzwT6nq8hIuf7MBcPVzw3cX3K](https://www.youtube.com/playlist?list=PLmPit9IIdzwT6nq8hIuf7MBcPVzw3cX3K)
 
 ---
 
@@ -51,7 +45,7 @@ Your support motivates me to keep creating high-quality, free DevOps content.
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/CloudWithVarJosh/Git-Masterclass.git
+git clone https://github.com/srikanthsoft/Git-Master.git
 ```
 
 2. **Navigate to the relevant part:**
@@ -63,9 +57,3 @@ cd Git-Masterclass/Part-1
 Each folder aligns with the corresponding video and builds on previous concepts.
 
 ---
-
-## Stay Connected
-
-* Follow me on **LinkedIn: [https://www.linkedin.com/in/varun-joshi-2b516752/](https://www.linkedin.com/in/varun-joshi-2b516752/)**
-* Subscribe to my **YouTube Channel: [https://www.youtube.com/@CloudWithVarJosh](https://www.youtube.com/@CloudWithVarJosh)**
-* Explore more on **GitHub: [https://github.com/CloudWithVarJosh](https://github.com/CloudWithVarJosh)**
