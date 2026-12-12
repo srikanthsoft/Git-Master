@@ -1,9 +1,5 @@
 # How GIT Works in Production | Part 1 of 2
 
-## Video reference for this masterclass is the following:
-
-[![Watch the video](https://img.youtube.com/vi/cYoKUTKOLnU/maxresdefault.jpg)](https://www.youtube.com/watch?v=cYoKUTKOLnU)
-
 ---
 
 ## Table of Contents
@@ -359,7 +355,7 @@ You may notice that my terminal prompt shows **`(master)`** after running `git i
 Example:
 
 ~~~
-┌-[varunjoshi@Varuns-MacBook-Pro]-[~/courses/Git-Masterclass/project-files](master)
+┌-[srikanth]-[~/courses/Git-Masterclass/project-files](master)
 └─>
 ~~~
 
