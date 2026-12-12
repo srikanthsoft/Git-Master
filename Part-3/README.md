@@ -1,12 +1,7 @@
 # How GIT Works in Production | Part 3 of 3
 
-## Video reference for this masterclass is the following:
 
-[![Watch the video](https://img.youtube.com/vi/AKxKPH08-7A/maxresdefault.jpg)](https://www.youtube.com/watch?v=AKxKPH08-7A&ab_channel=CloudWithVarJosh)
-
----
-
-## Table of Contents
+# Table of Contents
 
 - [Introduction](#introduction)  
 - [Rebasing](#rebasing)  
