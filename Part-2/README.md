@@ -1,12 +1,6 @@
 # How GIT Works in Production | Part 2 of 3
 
-## Video reference for this masterclass is the following:
-
-[![Watch the video](https://img.youtube.com/vi/JE8EqY1o3pA/maxresdefault.jpg)](https://www.youtube.com/watch?v=JE8EqY1o3pA&ab_channel=CloudWithVarJosh)
-
----
-
-## Table of Contents
+# Table of Contents
 
 * [Introduction](#introduction)  
 * [Why Remote](#why-remote)  
